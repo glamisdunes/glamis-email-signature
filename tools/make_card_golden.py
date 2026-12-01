@@ -19,8 +19,8 @@ Fonts: Archivo (variable, SIL Open Font License). It is not kept in this repo: t
 from the Glamis Golden Hour brand guide, save it as TTF with fontTools
 (TTFont(path).flavor = None, then save) and point ARCHIVO_TTF at it.
 Logos: golden/logos/ (white logo, navy logo, BRP Experiences mark).
-Status (Nov 30, 2026): drafts on the golden-hour branch, waiting for Matt to pick night or paper.
-The live cards on main are unchanged; Front changes only after his OK.
+Matt picked the paper (light) card on Nov 30, 2026: every teammate's card is in golden/paper/.
+The old sand cards (common/, people/) stay where they are, because emails already sent load them.
 """
 import argparse
 import os
